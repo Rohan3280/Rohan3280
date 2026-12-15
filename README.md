@@ -32,8 +32,8 @@ Python, PyTorch, FastAPI, LLM agents and evals, Gemini and Claude APIs, TypeScri
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Rohan3280&show_icons=true&count_private=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rohan3280&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Rohan3280&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&hide_rank=true" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rohan3280&layout=compact&langs_count=8&hide=html&theme=tokyonight&hide_border=true" alt="Top languages" />
 
 <img src="https://streak-stats.demolab.com?user=Rohan3280&theme=tokyonight&hide_border=true" alt="Contribution streak" />
 
